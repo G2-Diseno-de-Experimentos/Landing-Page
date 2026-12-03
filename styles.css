@@ -923,6 +923,12 @@ ul {
     background-color: var(--gray-50);
 }
 
+.aboutus .btn {
+    margin-top: 1.25rem;
+    gap: 0.5rem;
+    white-space: normal;
+}
+
 .video-container {
     max-width: 600px;
     margin: 0 auto 40px;

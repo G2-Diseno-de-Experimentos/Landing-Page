@@ -70,9 +70,10 @@ const translations = {
         'video_duration': 'Duración: 3:15',
 
         // Team
-        'team_title': 'Nuestro Equipo',
+        'team_title': 'Nuestro equipo',
         'team_video_title': 'Conoce al Equipo de ElectroLink',
-        'team_video_subtitle': 'Descubre quiénes están detrás de la innovación',
+        'team_video_subtitle': 'Conoce a HampCoders, el equipo detrás de ElectroLink.',
+        'team_video_watch': 'Ver el video en Microsoft Stream',
         'table_name': 'Nombre',
         'table_role': 'Rol',
         'table_description': 'Descripción',
@@ -197,7 +198,8 @@ const translations = {
         // Team
         'team_title': 'Our Team',
         'team_video_title': 'Meet the ElectroLink Team',
-        'team_video_subtitle': 'Discover who is behind the innovation',
+        'team_video_subtitle': 'Meet HampCoders, the team behind ElectroLink.',
+        'team_video_watch': 'Watch the video on Microsoft Stream',
         'table_name': 'Name',
         'table_role': 'Role',
         'table_description': 'Description',
